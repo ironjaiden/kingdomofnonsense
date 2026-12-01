@@ -75,7 +75,7 @@ html, body {
   .card ol { padding-left: 2em; }
 }
 
-/* Phones see a much smaller window onto the wall, so shrink the work to show more of it. */
+/* Phones see a much smaller window onto the wall, so shrink the work to show a bit more of it. */
 @media (max-width: 600px) {
   .bg {
     width: 250vmax;

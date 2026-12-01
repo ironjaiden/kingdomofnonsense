@@ -53,6 +53,8 @@ html, body {
   padding-left: 3.2em;
 }
 .card li { padding-left: 0.4em; }
+.card .aside { display: block; color: rgb(255 255 255 / 0.5); font-size: 0.85em; line-height: 1.5; }
+.card .aside a { color: #fff; }
 .card li::marker { color: rgb(255 255 255 / 0.45); }
 
 .card .foot {

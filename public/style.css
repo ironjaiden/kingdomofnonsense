@@ -3,6 +3,12 @@
 @font-face { font-family: "Intel One Mono"; src: url("fonts/intel-one-mono-400-italic-ext.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; unicode-range: U+02C8, U+02CC; }
 @font-face { font-family: "Intel One Mono"; src: url("fonts/intel-one-mono-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 
+html {
+  /* stop mobile Safari from inflating some lines' text in landscape */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 html, body {
   margin: 0;
   height: 100%;
@@ -29,7 +35,7 @@ html, body {
   box-sizing: border-box;
   width: fit-content;
   max-width: 100%;
-  padding: 1.67em 2.83em 1.33em 2.75em;
+  padding: 1.67em 2.83em 1.33em calc(2.75em + env(safe-area-inset-left, 0px));
   background: #100d0a;
   color: #fff;
   font-family: "Intel One Mono", ui-monospace, Menlo, monospace;
@@ -78,10 +84,15 @@ html, body {
 }
 
 /* Phones see a much smaller window onto the wall, so shrink the work to show more of it. */
-@media (max-width: 600px) {
+@media (max-width: 600px), (max-height: 500px) {
   .bg {
     width: 250vmax;
     height: 250vmax;
     transform: translate(-50%, -50%) rotate(-19.47deg) scale(0.6);
   }
+}
+
+/* Phones in landscape: very little height, so center the card and keep it compact. */
+@media (max-height: 500px) and (min-width: 441px) {
+  .card { top: 50%; transform: translateY(-50%); font-size: 12px; }
 }

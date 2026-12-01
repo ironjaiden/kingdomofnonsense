@@ -1,0 +1,15 @@
+{
+  "name": "kingdomofnonsense",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "bash scripts/fetch-old-work.sh",
+    "build": "node scripts/build-tile.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5",
+    "wrangler": "^4"
+  }
+}

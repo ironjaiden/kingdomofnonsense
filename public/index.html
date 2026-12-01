@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>nonsense</title>
+  <meta name="description" content="The design work of Jay Shaw.">
+  <link rel="preload" href="fonts/intel-one-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tile.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+  <script>
+    // Start each visit at a random spot on the (seamless) wall.
+    document.querySelector('.bg').style.backgroundPosition =
+      `${Math.round(Math.random() * 4000)}px ${Math.round(Math.random() * 4000)}px`;
+  </script>
+
+  <main class="card">
+    <p class="word"><b>nonsense</b> <span class="pos">(noun)</span> <i class="ipa">\ˈnän-ˌsen(t)s\</i></p>
+    <ol>
+      <li>an idea that is absurd or contrary to good sense</li>
+      <li>things of no importance or value</li>
+      <li>the design work of jay shaw</li>
+    </ol>
+    <p class="foot">
+      <i>synonym: <a href="https://grainwreck.com">grainwreck</a></i>
+      <a href="mailto:jay@kingdomofnonsense.com" aria-label="Email Jay">@</a>
+    </p>
+  </main>
+</body>
+</html>
